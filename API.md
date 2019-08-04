@@ -331,3 +331,20 @@ $.disableLibrary(); // disable all methods
 $.disableLibrary(0); // disable method with index 0
 $.disableLibrary([0, 1, 2]) // disable methods with index 0, 1, 2
 ```
+To get settings
+```js
+$.settings(); // all settings
+$.settings("WasmQueryErrorPrevent") // specific setting
+```
+To setup setting
+```js
+$.settings("WasmQueryErrorPrevent", true);
+```
+or
+```js
+$.settings("WasmQueryErrorPrevent", [true]);
+```
+or
+```js
+$.settings(["WasmQueryErrorPrevent"], true);
+```
