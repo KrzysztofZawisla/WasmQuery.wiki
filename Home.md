@@ -1,1 +1,1 @@
-Welcome to the WasmQuery wiki!
+Link to API https://github.com/KrzysztofZawisla/WasmQuery/wiki/API
