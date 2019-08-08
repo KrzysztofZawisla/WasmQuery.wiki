@@ -1,3 +1,3 @@
 Get started [English version]:
-- [API](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BEnglish%5D) 
+- [API](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BEnglish%5D)  
 Get started [Polish version]:
