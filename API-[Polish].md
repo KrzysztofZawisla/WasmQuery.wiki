@@ -1,5 +1,5 @@
 ## Spis funkcji
-- Rejestracja biblioteki
+- [Rejestracja biblioteki](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-do-rejestracji-biblioteki)
 
 ### Funkcja do rejestracji biblioteki
 Sygnatura funkcji
