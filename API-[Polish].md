@@ -4,7 +4,7 @@
 ### Funkcja do rejestracji biblioteki
 Sygnatura funkcji
 ```ts
-registerWasmQuery(selectors?: string | string[]): string | []string;
+registerWasmQuery(selectors?: string | string[]): string | string[];
 ```
 Przykład wykorzystania
 ```js
