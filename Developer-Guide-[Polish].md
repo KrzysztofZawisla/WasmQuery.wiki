@@ -1,7 +1,9 @@
 ## Spis treści
 - [Zasady utrzymania kodu]()
 - [Podział zawartości na pakiety]()
+   - [Pakiet główny]()
    - [Pakiet core]()
+      - [WasmQueryRegisterLibrary]()
    - [Pakiet shortQuery]()
    - [Pakiet timeQuery]()
 - [Nazwy zmiennych]()
@@ -9,5 +11,8 @@
 - [Wtyczka]()
 
 ## Podział zawartości na pakiety
+### Pakiet główny
+W skład tego pakietu wchodzi tylko plik `main.go` który zawiera funkcję główna. Jest odpowiedzialny za komunikacje z JavaScript'em poprzez channel, wywołanie funkcji inicjalizującej podstawowe wartości dla ustawień, oraz zarejestrowaniu do JavaScript'u globalnej funkcji `registerWasmQuery();`.
 ### Pakiet core
 W skład tego pakietu wchodzą najbardziej podstawowe funkcje związane z [rejestrowaniem](https://github.com/KrzysztofZawisla/WasmQuery/blob/master/src/go-src/core/wasmQueryRegisterLibrary.go)/[wyrejestrowaniem biblioteki](https://github.com/KrzysztofZawisla/WasmQuery/blob/master/src/go-src/core/wasmQueryDisableLibrary.go). Poza tym pakiet jest związany z zwalnianiem z pamięci [pakietów](https://github.com/KrzysztofZawisla/WasmQuery/blob/master/src/go-src/core/wasmQueryDisableLibrary.go)/[funkcji](https://github.com/KrzysztofZawisla/WasmQuery/blob/master/src/go-src/core/wasmQueryDisableLibrary.go) oraz [zmianą ustawień dla biblioteki](https://github.com/KrzysztofZawisla/WasmQuery/blob/master/src/go-src/core/wasmQuerySettingsSwitcher.go).
+
