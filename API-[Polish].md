@@ -56,3 +56,7 @@ $("h2")[3].hide();
 ***
 
 ## Moduł TimeQuery
+Dostęp do modułu uzyskamy poprzez:
+```js
+$.timeQuery;
+```
