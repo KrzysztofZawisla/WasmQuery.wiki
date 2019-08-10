@@ -1,5 +1,5 @@
 Spis treści
-- [Podział pakietów]()
+- [Podział zawartości na pakiety]()
 - [Nazwy zmiennych]()
 - [Template]()
 - [Wtyczka]()
