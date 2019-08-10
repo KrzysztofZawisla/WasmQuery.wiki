@@ -11,7 +11,6 @@
 - [Wtyczka]()
 
 ## Zasady pisania/utrzymania kodu
-Zasady:
  - nazwy zmiennych pisane camelCase
  - nazwy zmiennych pisane po angielsku
  - nad funkcją/zmienną globalną dodajemy komentarz co dana rzecz robi/czym jest.
