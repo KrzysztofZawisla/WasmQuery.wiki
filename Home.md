@@ -3,4 +3,4 @@ Get started [English version]:
 
 Get started [Polish version]:
 - [API](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D)
-
+- [Developer Guide]()
