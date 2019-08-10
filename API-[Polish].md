@@ -26,6 +26,6 @@ $("selector").funkcja();
 Kilka przykładowych wywołań funkcji na DOM elementach:
 ```js
 $(".test").css("color", "red");
-$("#test").css("color", "green");
-$("div").css("color", "blue");
+$("#test").attr("src", "https://www.youtube.com/watch?v=dQw4w9WgXcQ");
+$("input").val("You Spin Me Round round...");
 ```
