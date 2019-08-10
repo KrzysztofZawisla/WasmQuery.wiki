@@ -1,7 +1,7 @@
 ## Spis treści
 - [Zasady utrzymania kodu]()
 - [Podział zawartości na pakiety](https://github.com/KrzysztofZawisla/WasmQuery/wiki/Developer-Guide-%5BPolish%5D#podzia%C5%82-zawarto%C5%9Bci-na-pakiety)
-   - [Pakiet główny]()
+   - [Pakiet główny](https://github.com/KrzysztofZawisla/WasmQuery/wiki/Developer-Guide-%5BPolish%5D#pakiet-g%C5%82%C3%B3wny)
    - [Pakiet core]()
       - [WasmQueryRegisterLibrary]()
    - [Pakiet shortQuery]()
