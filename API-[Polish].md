@@ -47,3 +47,7 @@ $("#test")[1].toggleClass("alert");
 $("input")[2].css("border-radius", "15px");
 $("h2")[3].hide();
 ```
+
+***
+
+## Moduł TimeQuery
