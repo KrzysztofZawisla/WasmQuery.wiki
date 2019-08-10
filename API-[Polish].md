@@ -1,10 +1,12 @@
 ## Spis funkcji
 - [Rejestracja biblioteki](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-do-rejestracji-biblioteki)
+- Zmiana ustawień
+   - WasmQueryErrorPrevent
 - [ShortQuery](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-shorquery)
    - [Ogólna składnia](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#og%C3%B3lna-sk%C5%82adnia)
 - [TimeQuery](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-timequery)
 
-### Funkcja do rejestracji biblioteki
+### Rejestracji biblioteki
 Aby zaimplementować rozwiązania z biblioteki musisz ją najpierw zarejestrować. Bez tego nie będziesz miał dostępu do funkcji w niej zawartych. Jest to forma inicjalizacji biblioteki.
 
 Sygnatura funkcji:
@@ -18,6 +20,19 @@ registerWasmQuery("wasmQuery"); // rejestruje bibliotekę pod podaną przez uży
 registerWasmQuery(["$", "wasmQuery", "test"]); // rejestruje bibliotekę pod wiele nazw naraz
 ```
 [Odpowiednik w GO](https://github.com/KrzysztofZawisla/WasmQuery/blob/master/src/go-src/core/wasmQueryRegisterLibrary.go) jest dostępny w pakiecie `core` i pliku `wasmQueryRegisterLibrary.go` pod funkcją o nazwie `WasmQueryRegisterLibrary`
+### Ustawienia
+W WasmQuery mamy możemy mieć do czynienia z naprawdę dużą ilością operacji tablicowych. Może to nas wprowadzać w zakłopotanie. Z racji, że staramy się zapewnić Ci jak najlepszy "flow" podczas pisania kodu, to prowadziliśmy kilka ustawień które możesz w dowolnej chwili modyfikować.
+
+Sygnatura funkcji:
+```ts
+$.settings(selector?: string | string[], value?: boolean, boolean[]);
+```
+Przykład wykorzystania:
+```js
+$.settings(); // zwraca wszystkie możliwe ustawienia w postaci obiektu
+$.settings("WasmQueryErrorPrevent"); // zwraca stan ustawienia true/false
+$.settings("WasmQueryErrorPrevent", false); // ustawia daną opcję oraz zwraca stan ustawienia true/false
+```
 
 ***
 
