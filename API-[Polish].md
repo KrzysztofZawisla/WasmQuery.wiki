@@ -4,11 +4,11 @@
 ### Funkcja do rejestracji biblioteki
 Aby zaimplementować rozwiązania z biblioteki musisz ją najpierw zarejestrować. Bez tego nie będziesz miał dostępu do funkcji w niej zawartych. Jest to forma inicjalizacji biblioteki.
 
-Sygnatura funkcji
+Sygnatura funkcji:
 ```ts
 registerWasmQuery(selectors?: string | string[]): string | string[];
 ```
-Przykład wykorzystania
+Przykład wykorzystania:
 ```js
 registerWasmQuery(); // rejestruje bibliotekę pod znakiem $
 registerWasmQuery("wasmQuery"); // rejestruje bibliotekę pod podaną przez użytkownika nazwę
@@ -23,9 +23,17 @@ registerWasmQuery(["$", "wasmQuery", "test"]); // rejestruje bibliotekę pod wie
 ```js
 $("selector").funkcja();
 ```
-Kilka przykładowych wywołań funkcji na DOM elementach:
+Kilka przykładowych wywołań funkcji na zbiorze DOM elementów:
 ```js
 $(".test").css("color", "red");
 $("#test").attr("src", "https://www.youtube.com/watch?v=dQw4w9WgXcQ");
-$("input").val("You Spin Me Round round...");
+$("input").val("taco, burrito, etc.");
+$("a").href("https://www.youtube.com/watch?v=PGNiXGX2nLU");
+```
+Jeśli chcemy wywołać tylko na jednym DOM elemencie daną funkcję możemy podać indeks tablicy np.:
+```js
+$(".test")[0].css("color", "fuchsia");
+$("#test")[1].toggleClass("alert");
+$("input")[2].css("border-radius", "15px");
+$("h2")[3].hide();
 ```
