@@ -1,4 +1,4 @@
-## Spis funkcji
+# Spis funkcji
 - [Rejestracja biblioteki](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-do-rejestracji-biblioteki)
 
 ### Funkcja do rejestracji biblioteki
@@ -13,3 +13,4 @@ registerWasmQuery("wasmQuery"); // rejestruje bibliotekę pod podaną przez uży
 registerWasmQuery(["$", "wasmQuery", "test"]); // rejestruje bibliotekę pod wiele nazw naraz
 ```
 [Odpowiednik w GO](https://github.com/KrzysztofZawisla/WasmQuery/blob/master/src/go-src/core/wasmQueryRegisterLibrary.go) jest dostępny w pakiecie `core` i pliku `wasmQueryRegisterLibrary.go` pod funkcją o nazwie `WasmQueryRegisterLibrary`
+## moduł shorQuery 
