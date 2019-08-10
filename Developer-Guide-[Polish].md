@@ -16,6 +16,7 @@
  - nad funkcją/zmienną globalną dodajemy komentarz co dana rzecz robi/czym jest.
  - jeśli czegoś nie musimy eksportować to tego nie robimy
  - pliki nazywamy z prefixem wasmQuery
+ - funkcje/zmienne eksportowane nazywamy z prefixem WasmQuery
  - w przypadku pakietu shortQuery dzielimy funkcjonalności na te zwykłe oraz te forArray. Jeśli dana funkcjonalność jest tylko dla tablic to nie dodajemy do niej forArray
  - zmienne w pętlach nazywamy od `i` w górę
  - w przypadku pętli for range używamy jako zmiennych `key` oraz `value`. Jeśli te nazwy zakrywają jakąś inną to `keyOfIteration` oraz `valueOfIteration`
