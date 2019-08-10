@@ -25,7 +25,7 @@ W WasmQuery mamy możemy mieć do czynienia z naprawdę dużą ilością operacj
 
 Sygnatura funkcji:
 ```ts
-$.settings(selector?: string | string[], value?: boolean, boolean[]);
+$.settings(selectors?: string | string[], values?: boolean, boolean[]);
 ```
 Przykład wykorzystania:
 ```js
