@@ -22,6 +22,9 @@
  - tablica zwracana to `outputArray`
  - jedna wartość dla najbardziej zagnieżdżonej iteracji to `valueOfIteration`
  - tablica wartości przy zagnieżdżonych pętlach nosi nazwę `arrayForOneValue`
+ - selektor w kodzie zapisujemy pod zmienną o nazwie `selector`
+ - wartość w kodzie zapisujemy pod zmienną o nazwie `value`
+ - staramy się budować statementy przy użyciu if'ów i returnów jeśli jest to możliwe aby wyprowadzić jak najkrótszą ścieżkę dla poszczególnego wywołania
 ## Podział zawartości na pakiety
 ### Pakiet główny
 W skład tego pakietu wchodzi tylko plik `main.go` który zawiera funkcję główna. Jest odpowiedzialny za komunikacje z JavaScript'em poprzez channel, wywołanie funkcji inicjalizującej podstawowe wartości dla ustawień, oraz zarejestrowaniu do JavaScript'u globalnej funkcji `registerWasmQuery();`.
