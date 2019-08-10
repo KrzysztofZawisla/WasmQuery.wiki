@@ -23,5 +23,9 @@ registerWasmQuery(["$", "wasmQuery", "test"]); // rejestruje bibliotekę pod wie
 ```js
 $("selector").funkcja();
 ```
-Dla przykładu aby
-###  
+Kilka przykładowych wywołań funkcji na DOM elementach:
+```js
+$(".test").css("color", "red");
+$("#test").css("color", "green");
+$("div").css("color", "blue");
+```
