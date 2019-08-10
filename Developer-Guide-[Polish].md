@@ -17,7 +17,11 @@
  - jeśli czegoś nie musimy eksportować to tego nie robimy
  - pliki nazywamy z prefixem wasmQuery
  - w przypadku pakietu shortQuery dzielimy funkcjonalności na te zwykłe oraz te forArray. Jeśli dana funkcjonalność jest tylko dla tablic to nie dodajemy do niej forArray
-
+ - zmienne w pętlach nazywamy od `i` w górę
+ - w przypadku pętli for range używamy jako zmiennych `key` oraz `value`. Jeśli te nazwy zakrywają jakąś inną to `keyOfIteration` oraz `valueOfIteration`
+ - tablica zwracana to `outputArray`
+ - jedna wartość dla najbardziej zagnieżdżonej iteracji to `valueOfIteration`
+ - tablica wartości przy zagnieżdżonych pętlach nosi nazwę `arrayForOneValue`
 ## Podział zawartości na pakiety
 ### Pakiet główny
 W skład tego pakietu wchodzi tylko plik `main.go` który zawiera funkcję główna. Jest odpowiedzialny za komunikacje z JavaScript'em poprzez channel, wywołanie funkcji inicjalizującej podstawowe wartości dla ustawień, oraz zarejestrowaniu do JavaScript'u globalnej funkcji `registerWasmQuery();`.
