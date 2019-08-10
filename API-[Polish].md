@@ -36,7 +36,7 @@ $.settings("WasmQueryErrorPrevent", false); // ustawia daną opcję oraz zwraca 
 
 ***
 
-## Moduł ShorQuery
+## Moduł ShortQuery
 Dostęp do modułu uzyskamy poprzez:
 ```js
 $();
