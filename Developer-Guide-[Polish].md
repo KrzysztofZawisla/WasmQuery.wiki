@@ -19,7 +19,7 @@ W skład tego pakietu wchodzą najbardziej podstawowe funkcje związane z [rejes
 ### Template dla funkcji obsługującej pojedynczy element w GO
 Nazwa pliku:
 ```txt
-prefix(wasmQuery)+nazwa funkcjonalności.go
+wasmQuery+nazwa funkcjonalności.go
 ```
 np.:
 ```txt
