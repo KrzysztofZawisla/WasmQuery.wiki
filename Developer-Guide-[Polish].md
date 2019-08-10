@@ -2,7 +2,7 @@
 - [Zasady utrzymania kodu]()
 - [Podział zawartości na pakiety](https://github.com/KrzysztofZawisla/WasmQuery/wiki/Developer-Guide-%5BPolish%5D#podzia%C5%82-zawarto%C5%9Bci-na-pakiety)
    - [Pakiet główny](https://github.com/KrzysztofZawisla/WasmQuery/wiki/Developer-Guide-%5BPolish%5D#pakiet-g%C5%82%C3%B3wny)
-   - [Pakiet core]()
+   - [Pakiet core](https://github.com/KrzysztofZawisla/WasmQuery/wiki/Developer-Guide-%5BPolish%5D#pakiet-core)
       - [WasmQueryRegisterLibrary]()
    - [Pakiet shortQuery]()
    - [Pakiet timeQuery]()
