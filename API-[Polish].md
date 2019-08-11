@@ -79,10 +79,10 @@ $("h2")[3].hide();
 
 ***
 
-## Moduł TimeQuery
+## Moduł Time
 Dostęp do modułu uzyskamy poprzez:
 ```js
-$.timeQuery;
+$.time;
 ```
 Moduł ten pozwala na uzyskania szczegółowych informacji o czasie/dacie oraz na manipulacje nim/nią.
 ### Funkcja now
@@ -90,54 +90,54 @@ Funkcja ta zwraca pełną aktualną datę według formatu w GO.
 
 Sygnatura funkcji:
 ```ts
-$.timeQuery.now(): string;
+$.time.now(): string;
 ```
 ### Funkcja year
 Funkcja ta zwraca aktualny rok.
 
 Sygnatura funkcji:
 ```ts
-$.timeQuery.year(): string;
+$.time.year(): string;
 ```
 ### Funkcja month
 Funkcja ta zwraca aktualny miesiąc.
 
 Sygnatura funkcji:
 ```ts
-$.timeQuery.month(): string;
+$.time.month(): string;
 ```
 ### Funkcja day
 Funkcja ta zwraca aktualny dzień miesiąca.
 
 Sygnatura funkcji:
 ```ts
-$.timeQuery.day(): string;
+$.time.day(): string;
 ```
 ### Funkcja hour
 Funkcja ta zwraca aktualną godzinę.
 
 Sygnatura funkcji:
 ```ts
-$.timeQuery.hour(): string;
+$.time.hour(): string;
 ```
 ### Funkcja minute
 Funkcja ta zwraca aktualną minutę.
 
 Sygnatura funkcji:
 ```ts
-$.timeQuery.minute(): string;
+$.time.minute(): string;
 ```
 ### Funkcja second
 Funkcja ta zwraca aktualną sekundę.
 
 Sygnatura funkcji:
 ```ts
-$.timeQuery.second(): string;
+$.time.second(): string;
 ```
 ### Funkcja nanosecond
 Funkcja ta zwraca aktualną nanosekundę.
 
 Sygnatura funkcji:
 ```ts
-$.timeQuery.nanosecond(): string;
+$.time.nanosecond(): string;
 ```
