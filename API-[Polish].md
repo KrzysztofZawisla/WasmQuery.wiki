@@ -4,7 +4,7 @@
    - [Ustawienie WasmQueryErrorPrevent](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#ustawienie-wasmqueryerrorprevent)
 - [ShortQuery](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-shorquery)
    - [Ogólna składnia](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#og%C3%B3lna-sk%C5%82adnia)
-- [TimeQuery](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-timequery)
+- [Time](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-timequery)
    - [Funkcja now](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-now)
    - [Funkcja year](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-year)
    - [Funkcja month](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-month)
