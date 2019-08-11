@@ -1,7 +1,7 @@
 ## Spis treści
 - [Rejestracja biblioteki](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-do-rejestracji-biblioteki)
 - [Ustawienia](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#ustawienia)
-   - [Ustawienie WasmQueryErrorPrevent]()
+   - [Ustawienie WasmQueryErrorPrevent](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#ustawienie-wasmqueryerrorprevent)
 - [ShortQuery](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-shorquery)
    - [Ogólna składnia](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#og%C3%B3lna-sk%C5%82adnia)
 - [TimeQuery](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-timequery)
