@@ -75,3 +75,11 @@ Dostęp do modułu uzyskamy poprzez:
 ```js
 $.timeQuery;
 ```
+Moduł ten pozwala na uzyskania szczegółowych informacji o czasie/dacie oraz na manipulacje nim/nią.
+### Funkcja now
+Funkcja ta zwraca pełną aktualną datę w string'u według formatu w GO.
+
+Sygnatura funkcji:
+```ts
+$.timeQuery.now(): string;
+```
