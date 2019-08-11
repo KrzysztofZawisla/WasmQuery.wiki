@@ -5,7 +5,8 @@
 - [ShortQuery](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-shorquery)
    - [Ogólna składnia](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#og%C3%B3lna-sk%C5%82adnia)
 - [TimeQuery](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-timequery)
-
+   - [Funkcja now](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-now)
+   - [Funkcja year]() 
 ### Rejestracji biblioteki
 Aby zaimplementować rozwiązania z biblioteki musisz ją najpierw zarejestrować. Bez tego nie będziesz miał dostępu do funkcji w niej zawartych. Jest to forma inicjalizacji biblioteki.
 
@@ -77,9 +78,58 @@ $.timeQuery;
 ```
 Moduł ten pozwala na uzyskania szczegółowych informacji o czasie/dacie oraz na manipulacje nim/nią.
 ### Funkcja now
-Funkcja ta zwraca pełną aktualną datę w string'u według formatu w GO.
+Funkcja ta zwraca pełną aktualną datę według formatu w GO.
 
 Sygnatura funkcji:
 ```ts
 $.timeQuery.now(): string;
+```
+### Funkcja year
+Funkcja ta zwraca aktualny rok.
+
+Sygnatura funkcji:
+```ts
+$.timeQuery.year(): string;
+```
+### Funkcja month
+Funkcja ta zwraca aktualny miesiąc.
+
+Sygnatura funkcji:
+```ts
+$.timeQuery.month(): string;
+```
+### Funkcja day
+Funkcja ta zwraca aktualny dzień miesiąca.
+
+Sygnatura funkcji:
+```ts
+$.timeQuery.day(): string;
+```
+### Funkcja hour
+Funkcja ta zwraca aktualną godzinę.
+
+Sygnatura funkcji:
+```ts
+$.timeQuery.hour(): string;
+```
+### Funkcja minute
+Funkcja ta zwraca aktualną minutę.
+
+Sygnatura funkcji:
+```ts
+$.timeQuery.minute(): string;
+```
+### Funkcja second
+Funkcja ta zwraca aktualną sekundę.
+
+Sygnatura funkcji:
+```ts
+$.timeQuery.second(): string;
+```
+### Funkcja nanosecond
+Funkcja ta zwraca aktualną nanosekundę.
+
+Sygnatura funkcji:
+```ts
+$.timeQuery.nanosecond(): string;
 ```
