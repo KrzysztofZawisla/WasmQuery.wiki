@@ -1,7 +1,7 @@
 ## Spis treści
 - [Rejestracja biblioteki](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-do-rejestracji-biblioteki)
 - [Ustawienia](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#ustawienia)
-   - WasmQueryErrorPrevent
+   - [Ustawienie WasmQueryErrorPrevent]()
 - [ShortQuery](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-shorquery)
    - [Ogólna składnia](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#og%C3%B3lna-sk%C5%82adnia)
 - [TimeQuery](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-timequery)
@@ -40,6 +40,8 @@ $.settings(); // zwraca wszystkie możliwe ustawienia w postaci obiektu
 $.settings("WasmQueryErrorPrevent"); // zwraca stan ustawienia true/false
 $.settings("WasmQueryErrorPrevent", false); // ustawia daną opcję oraz zwraca stan ustawienia true/false
 ```
+### Ustawienie WasmQueryErrorPrevent
+Ustawienie te domyślnie jest ustawione na `true`. Ustawienie te ma na celu ochronić mniej świadomych programistów przed błędami popełnianymi podczas operacji tablicowych.
 
 ***
 
