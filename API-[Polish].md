@@ -28,7 +28,7 @@ registerWasmQuery(["$", "wasmQuery", "test"]); // rejestruje bibliotekę pod wie
 ```
 [Odpowiednik w GO](https://github.com/KrzysztofZawisla/WasmQuery/blob/master/src/go-src/core/wasmQueryRegisterLibrary.go) jest dostępny w pakiecie `core` i pliku `wasmQueryRegisterLibrary.go` pod funkcją o nazwie `WasmQueryRegisterLibrary`
 ### Ustawienia
-W WasmQuery mamy możemy mieć do czynienia z naprawdę dużą ilością operacji tablicowych. Może to nas wprowadzać w zakłopotanie. Z racji, że staramy się zapewnić Ci jak najlepszy "flow" podczas pisania kodu, to prowadziliśmy kilka ustawień które możesz w dowolnej chwili modyfikować.
+W WasmQuery możemy mieć do czynienia z naprawdę dużą ilością operacji tablicowych. Może to nas wprowadzać w zakłopotanie. Z racji, że staramy się zapewnić Ci jak najlepszy "flow" podczas pisania kodu, to prowadziliśmy kilka ustawień które możesz w dowolnej chwili modyfikować.
 
 Sygnatura funkcji:
 ```ts
