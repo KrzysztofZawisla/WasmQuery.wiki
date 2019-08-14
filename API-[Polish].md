@@ -34,7 +34,13 @@ W WasmQuery możemy mieć do czynienia z naprawdę dużą ilością operacji tab
 
 Sygnatura funkcji:
 ```ts
-$.settings(selectors?: string | string[], values?: boolean | boolean[]): Object | boolean | boolean[];
+$.settings(): SettingsObject
+$.settings(selector: string): boolean;
+$.settings(selectors: string[]): boolean[];
+$.settings(selector: string, value: boolean): boolean;
+$.settings(selectors: string[], value: boolean): boolean[];
+$.settings(selector: string, values: boolean[]): boolean[];
+$.settings(selectors: string[], values: boolean[]): boolean[];
 ```
 Przykład wykorzystania:
 ```js
