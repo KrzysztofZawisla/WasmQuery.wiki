@@ -18,7 +18,9 @@ Aby zaimplementować rozwiązania z biblioteki musisz ją najpierw zarejestrowa�
 
 Sygnatura funkcji:
 ```ts
-registerWasmQuery(selectors?: string | string[]): string | string[];
+registerWasmQuery(): string;
+registerWasmQuery(selector: string): string;
+registerWasmQuery(selectors: string[]): string[]
 ```
 Przykład wykorzystania:
 ```js
