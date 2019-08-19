@@ -38,8 +38,8 @@
    - [Funkcja nanosecond](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-nanosecond)
 - [Moduł Crypto](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-crypto)
    - [Funkcja sha512]()
-   - [Funkcja sha256](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-sha256)
    - [Funkcja sha384]()
+   - [Funkcja sha256](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-sha256)
    - [Funkcja sha224]()
    - [Funkcja sha1]()
    - [Funkcja md5]()
@@ -193,15 +193,15 @@ Funkcja ta tworzy hash sha512.
 ```ts
 $.crypto.sha512(value: string): string;
 ```
-### Funkcja sha256
-Funkcja ta tworzy hash sha256.
-```ts
-$.crypto.sha256(value: string): string;
-```
 ### Funkcja sha384
 Funkcja ta tworzy hash sha384.
 ```ts
 $.crypto.sha384(value: string): string;
+```
+### Funkcja sha256
+Funkcja ta tworzy hash sha256.
+```ts
+$.crypto.sha256(value: string): string;
 ```
 ### Funkcja sha224
 Funkcja ta tworzy hash sha224.
