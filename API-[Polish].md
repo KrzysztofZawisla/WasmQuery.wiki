@@ -14,7 +14,7 @@
    - [Funkcja second](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-second)
    - [Funkcja nanosecond](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-nanosecond)
 - [Crypto](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-crypto)
-   - [Funkcja SHA256]()
+   - [Funkcja SHA256](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-sha256)
 ### Rejestracji biblioteki
 Aby zaimplementować rozwiązania z biblioteki musisz ją najpierw zarejestrować. Bez tego nie będziesz miał dostępu do funkcji w niej zawartych. Jest to forma inicjalizacji biblioteki.
 
@@ -163,5 +163,5 @@ Moduł ten pozwala wykorzystanie popularnych algorytmów szyfrujących/haszując
 ### Funkcja SHA256
 Funkcja ta tworzy hash.
 ```ts
-$.time.sha256(value: string): string;
+$.crypto.sha256(value: string): string;
 ```
