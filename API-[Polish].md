@@ -37,7 +37,12 @@
    - [Funkcja second](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-second)
    - [Funkcja nanosecond](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-nanosecond)
 - [Moduł Crypto](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-crypto)
+   - [Funkcja sha512]()
    - [Funkcja sha256](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-sha256)
+   - [Funkcja sha384]()
+   - [Funkcja sha224]()
+   - [Funkcja sha1]()
+   - [Funkcja md5]()
 ### Rejestracji biblioteki
 Aby zaimplementować rozwiązania z biblioteki musisz ją najpierw zarejestrować. Bez tego nie będziesz miał dostępu do funkcji w niej zawartych. Jest to forma inicjalizacji biblioteki.
 
