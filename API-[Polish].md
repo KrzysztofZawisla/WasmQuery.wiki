@@ -25,7 +25,7 @@ registerWasmQuery(selector: string): string;
 registerWasmQuery(selectors: string[]): string[]
 ```
 Przykład wykorzystania:
-```js
+```ts
 registerWasmQuery(); // rejestruje bibliotekę pod znakiem $
 registerWasmQuery("wasmQuery"); // rejestruje bibliotekę pod podaną przez użytkownika nazwę
 registerWasmQuery(["$", "wasmQuery", "test"]); // rejestruje bibliotekę pod wiele nazw naraz
@@ -45,7 +45,7 @@ $.settings(selector: string, values: boolean[]): boolean[];
 $.settings(selectors: string[], values: boolean[]): boolean[];
 ```
 Przykład wykorzystania:
-```js
+```ts
 $.settings(); // zwraca wszystkie możliwe ustawienia w postaci obiektu
 $.settings("WasmQueryErrorPrevent"); // zwraca stan ustawienia true/false
 $.settings("WasmQueryErrorPrevent", false); // ustawia daną opcję oraz zwraca stan ustawienia true/false
@@ -57,30 +57,30 @@ Ustawienie te domyślnie jest ustawione na `true`. Ustawienie te ma na celu ochr
 
 ## Moduł ShortQuery
 Dostęp do modułu uzyskamy poprzez:
-```js
+```ts
 $();
 ```
 Moduł ten w dość mocnym stopniu wzoruje się na [jQuery](https://jquery.com/). Zasada działania jest podobna do wspomnianego już [jQuery](https://jquery.com/) lecz nie identyczna. Pozwoliliśmy sobie rozbudować ideę „Write Less, Do More” poprzez zmianę sposobu działania konstruktora. W ShortQuery konstruktor zwraca tablice elementów wraz ze swoimi funkcjami oraz dodaje dla każdego elementu z tablicy funkcję która jest odpowiednikiem wykonywanym na całym zbiorze czyli tablicy. W skrócie dzięki temu rozwiązaniu możemy wywoływać funkcje dla poszczególnych elementów w ten sposób `$("selektor")[indeks].funkcja();`. Poza tym w ShortQuery większość funkcji nie zwraca this tylko stan końcowy elementu co pozwala na przetwarzanie tej informacji dalej w kodzie. Dodatkowo zastąpiliśmy model łańcuchowych wykonań funkcji na operacje tablicowe co jeszcze bardziej pozwoliło skrócić ilość kodu. Dla przykładu nadanie trzem elementom o klasie `test` atrybutu `alt` oraz `src` nie wygląda:
-```js
+```ts
 $(".test").attr("alt", "Nosacz Sundajski").attr("src", "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Proboscis_Monkey.jpg/240px-Proboscis_Monkey.jpg");
 ```
 tylko tak:
-```js
+```ts
 $(".test").attr(["alt", "src"], ["Nosacz Sundajski", "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Proboscis_Monkey.jpg/240px-Proboscis_Monkey.jpg"]);
 ```
 ### Ogólna składnia
-```js
+```ts
 $("selector").funkcja();
 ```
 Kilka przykładowych wywołań funkcji na zbiorze DOM elementów:
-```js
+```ts
 $(".test").css("color", "red");
 $("#test").attr("src", "https://www.youtube.com/watch?v=dQw4w9WgXcQ");
 $("input").val("taco, burrito, etc.");
 $("a").href("https://www.youtube.com/watch?v=PGNiXGX2nLU");
 ```
 Jeśli chcemy wywołać tylko na jednym DOM elemencie daną funkcję możemy podać indeks tablicy np.:
-```js
+```ts
 $(".test")[0].css("color", "fuchsia");
 $("#test")[1].toggleClass("alert");
 $("input")[2].css("border-radius", "15px");
@@ -91,7 +91,7 @@ $("h2")[3].hide();
 
 ## Moduł Time
 Dostęp do modułu uzyskamy poprzez:
-```js
+```ts
 $.time;
 ```
 Moduł ten pozwala na uzyskania szczegółowych informacji o czasie/dacie oraz na manipulacje nim/nią.
@@ -156,7 +156,12 @@ $.time.nanosecond(): string;
 
 ## Moduł Crypto
 Dostęp do modułu uzyskamy poprzez:
-```js
+```ts
 $.crypto;
 ```
-Moduł ten pozwala wykorzystanie popularnych algorytmów szyfrujących/haszujących.
+Moduł ten pozwala wykorzystanie popularnych algorytmów szyfrujących/haszujących.\
+### Funkcja SHA256
+Funkcja ta tworzy hash.
+```ts
+$.time.sha256(value: string): string;
+```
