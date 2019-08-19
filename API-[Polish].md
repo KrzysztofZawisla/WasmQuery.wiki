@@ -161,7 +161,7 @@ $.crypto;
 ```
 Moduł ten pozwala wykorzystanie popularnych algorytmów szyfrujących/haszujących.\
 ### Funkcja SHA256
-Funkcja ta tworzy hash.
+Funkcja ta tworzy hash sha256.
 ```ts
 $.crypto.sha256(value: string): string;
 ```
