@@ -1,4 +1,5 @@
 ## Spis treści
+- [Kompilacja przy użyciu WasmQueryBuilder]()
 - [Rejestracja biblioteki](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-do-rejestracji-biblioteki)
 - [Ustawienia](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#ustawienia)
 - [Moduł ShortQuery](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-shorquery)
