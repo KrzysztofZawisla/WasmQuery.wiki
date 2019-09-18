@@ -231,3 +231,13 @@ Funkcja ta tworzy hash md5.
 ```ts
 $.crypto.md5(value: string): string;
 ```
+### Funkcja keccak256
+Funkcja ta tworzy hash keccak256.
+```ts
+$.crypto.keccak256(value: string): string;
+```
+### Funkcja keccak512
+Funkcja ta tworzy hash keccak512.
+```ts
+$.crypto.keccak512(value: string): string;
+```
