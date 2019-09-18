@@ -172,24 +172,54 @@ Funkcja ta tworzy hash sha1.
 $.crypto.sha1(value: string): string;
 ```
 ### Funkcja sha224
-Funkcja ta tworzy hash sha224.
+Funkcja ta tworzy hash sha2 - 224.
 ```ts
 $.crypto.sha224(value: string): string;
 ```
 ### Funkcja sha256
-Funkcja ta tworzy hash sha256.
+Funkcja ta tworzy hash sha2 - 256.
 ```ts
 $.crypto.sha256(value: string): string;
 ```
 ### Funkcja sha384
-Funkcja ta tworzy hash sha384.
+Funkcja ta tworzy hash sha2 - 384.
 ```ts
 $.crypto.sha384(value: string): string;
 ```
 ### Funkcja sha512
-Funkcja ta tworzy hash sha512.
+Funkcja ta tworzy hash sha2 - 512.
 ```ts
 $.crypto.sha512(value: string): string;
+```
+### Funkcja sha512_224
+Funkcja ta tworzy hash sha2 - 512/224.
+```ts
+$.crypto.sha512_224(value: string): string;
+```
+### Funkcja sha512_256
+Funkcja ta tworzy hash sha2 - 512/256.
+```ts
+$.crypto.sha512_256(value: string): string;
+```
+### Funkcja sha3_224
+Funkcja ta tworzy hash sha3 - 224.
+```ts
+$.crypto.sha3_224(value: string): string;
+```
+### Funkcja sha3_256
+Funkcja ta tworzy hash sha3 - 256.
+```ts
+$.crypto.sha3_256(value: string): string;
+```
+### Funkcja sha3_384
+Funkcja ta tworzy hash sha3 - 384.
+```ts
+$.crypto.sha3_384(value: string): string;
+```
+### Funkcja sha3_512
+Funkcja ta tworzy hash sha3 - 512.
+```ts
+$.crypto.sha3_512(value: string): string;
 ```
 ### Funkcja md4
 Funkcja ta tworzy hash md4.
