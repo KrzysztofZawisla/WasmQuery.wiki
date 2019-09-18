@@ -165,7 +165,12 @@ Dostęp do modułu uzyskamy poprzez:
 ```ts
 $.crypto;
 ```
-Moduł ten pozwala wykorzystanie popularnych algorytmów szyfrujących/haszujących.\
+Moduł ten pozwala wykorzystanie popularnych algorytmów szyfrujących/haszujących.
+### Funkcja sha1
+Funkcja ta tworzy hash sha1.
+```ts
+$.crypto.sha1(value: string): string;
+```
 ### Funkcja sha512
 Funkcja ta tworzy hash sha512.
 ```ts
@@ -186,10 +191,10 @@ Funkcja ta tworzy hash sha224.
 ```ts
 $.crypto.sha224(value: string): string;
 ```
-### Funkcja sha1
-Funkcja ta tworzy hash sha1.
+### Funkcja md4
+Funkcja ta tworzy hash md4.
 ```ts
-$.crypto.sha1(value: string): string;
+$.crypto.md4(value: string): string;
 ```
 ### Funkcja md5
 Funkcja ta tworzy hash md5.
