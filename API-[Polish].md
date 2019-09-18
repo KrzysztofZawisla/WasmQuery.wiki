@@ -49,6 +49,14 @@
    - [Funkcja sha3_512](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-sha3_512)
    - [Funkcja md4](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-md4)
    - [Funkcja md5](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-md5)
+- [Moduł Hash](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-hash)
+   - [Funkcja adler32](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-adler32)
+   - [Funkcja fnv1_32](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-fnv1_32)
+   - [Funkcja fnv1a_32](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-fnv1a_32)
+   - [Funkcja fnv1_64](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-fnv1_64)
+   - [Funkcja fnv1a_64](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-fnv1a_64)
+   - [Funkcja fnv1_128](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-fnv1_128)
+   - [Funkcja fnv1a_128](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-fnv1a_128)
 ### Rejestracji biblioteki
 Aby zaimplementować rozwiązania z biblioteki musisz ją najpierw zarejestrować. Bez tego nie będziesz miał dostępu do funkcji w niej zawartych. Jest to forma inicjalizacji biblioteki.
 
@@ -247,4 +255,48 @@ $.crypto.keccak256(value: string): string;
 Funkcja ta tworzy hash keccak512.
 ```ts
 $.crypto.keccak512(value: string): string;
+```
+
+***
+
+## Moduł Hash
+Dostęp do modułu uzyskamy poprzez:
+```ts
+$.hash;
+```
+Moduł ten pozwala wykorzystanie popularnych algorytmów haszujących.
+### Funkcja adler32
+Funkcja ta tworzy hash adler32.
+```ts
+$.crypto.adler32(value: string): string;
+```
+### Funkcja fnv1_32
+Funkcja ta tworzy hash fnv1_32.
+```ts
+$.crypto.fnv1_32(value: string): string;
+```
+### Funkcja fnv1a_32
+Funkcja ta tworzy hash fnv1a_32.
+```ts
+$.crypto.fnv1a_32(value: string): string;
+```
+### Funkcja fnv1_64
+Funkcja ta tworzy hash fnv1_64.
+```ts
+$.crypto.fnv1_64(value: string): string;
+```
+### Funkcja fnv1a_64
+Funkcja ta tworzy hash fnv1a_64.
+```ts
+$.crypto.fnv1a_64(value: string): string;
+```
+### Funkcja fnv1_128
+Funkcja ta tworzy hash fnv1_128.
+```ts
+$.crypto.fnv1_128(value: string): string;
+```
+### Funkcja fnv1a_128
+Funkcja ta tworzy hash fnv1a_128.
+```ts
+$.crypto.fnv1a_128(value: string): string;
 ```
