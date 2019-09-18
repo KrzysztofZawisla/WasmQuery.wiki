@@ -1,6 +1,5 @@
 ## Spis treści
 - [Rejestracja biblioteki](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-do-rejestracji-biblioteki)
-- [Ustawienia](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#ustawienia)
 - [Moduł ShortQuery](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-shortquery)
    - [Ogólna składnia](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#og%C3%B3lna-sk%C5%82adnia)
    - [Funkcja addClass]()
@@ -50,36 +49,15 @@ Sygnatura funkcji:
 ```ts
 registerWasmQuery(): string;
 registerWasmQuery(selector: string): string;
-registerWasmQuery(selectors: string[]): string[]
+registerWasmQuery(selectors: string[]): string[];
 ```
 Przykład wykorzystania:
 ```ts
 registerWasmQuery(); // rejestruje bibliotekę pod znakiem $
 registerWasmQuery("wasmQuery"); // rejestruje bibliotekę pod podaną przez użytkownika nazwę
-registerWasmQuery(["$", "wasmQuery", "test"]); // rejestruje bibliotekę pod wiele nazw naraz
+registerWasmQuery(["$", "wasmQuery", "test"]); // rejestruje bibliotekę pod wiele nazw podanych przez użytkownika naraz
 ```
 [Odpowiednik w GO](https://github.com/KrzysztofZawisla/WasmQuery/blob/master/src/go-src/core/wasmQueryRegisterLibrary.go) jest dostępny w pakiecie `core` i pliku `wasmQueryRegisterLibrary.go` pod funkcją o nazwie `WasmQueryRegisterLibrary`
-### Ustawienia
-W WasmQuery możemy mieć do czynienia z naprawdę dużą ilością operacji tablicowych. Może to nas wprowadzać w zakłopotanie. Z racji, że staramy się zapewnić Ci jak najlepszy "flow" podczas pisania kodu, to prowadziliśmy kilka ustawień które możesz w dowolnej chwili modyfikować.
-
-Sygnatura funkcji:
-```ts
-$.settings(): SettingsObject
-$.settings(selector: string): boolean;
-$.settings(selectors: string[]): boolean[];
-$.settings(selector: string, value: boolean): boolean;
-$.settings(selectors: string[], value: boolean): boolean[];
-$.settings(selector: string, values: boolean[]): boolean[];
-$.settings(selectors: string[], values: boolean[]): boolean[];
-```
-Przykład wykorzystania:
-```ts
-$.settings(); // zwraca wszystkie możliwe ustawienia w postaci obiektu
-$.settings("WasmQueryErrorPrevent"); // zwraca stan ustawienia true/false
-$.settings("WasmQueryErrorPrevent", false); // ustawia daną opcję oraz zwraca stan ustawienia true/false
-```
-### Ustawienie WasmQueryErrorPrevent
-Ustawienie te domyślnie jest ustawione na `true`. Ustawienie te ma na celu ochronić mniej świadomych programistów przed błędami popełnianymi podczas operacji tablicowych.
 
 ***
 
