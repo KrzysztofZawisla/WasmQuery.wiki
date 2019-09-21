@@ -57,6 +57,7 @@
    - [Funkcja fnv1a_64](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-fnv1a_64)
    - [Funkcja fnv1_128](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-fnv1_128)
    - [Funkcja fnv1a_128](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#funkcja-fnv1a_128)
+- [Moduł Math](https://github.com/KrzysztofZawisla/WasmQuery/wiki/API-%5BPolish%5D#modu%C5%82-math)
 ### Rejestracji biblioteki
 Aby zaimplementować rozwiązania z biblioteki musisz ją najpierw zarejestrować. Bez tego nie będziesz miał dostępu do funkcji w niej zawartych. Jest to forma inicjalizacji biblioteki.
 
@@ -300,3 +301,12 @@ Funkcja ta tworzy hash fnv1a_128.
 ```ts
 $.crypto.fnv1a_128(value: string): string;
 ```
+
+***
+
+## Moduł Math
+Dostęp do modułu uzyskamy poprzez:
+```ts
+$.math;
+```
+Moduł ten udostępnia różne wartości i funkcje matematyczne.
