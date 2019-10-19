@@ -92,7 +92,7 @@ $(".test").attr(["alt", "src"], ["Nosacz Sundajski", "https://upload.wikimedia.o
 ```
 ### Ogólna składnia
 ```ts
-$("selector").funkcja();
+$("selektor").funkcja();
 ```
 Kilka przykładowych wywołań funkcji na zbiorze DOM elementów:
 ```ts
