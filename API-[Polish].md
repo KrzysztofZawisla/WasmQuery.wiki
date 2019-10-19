@@ -70,8 +70,8 @@ registerWasmQuery(selectors: string[]): string[];
 Przykład wykorzystania:
 ```ts
 registerWasmQuery(); // rejestruje bibliotekę pod znakiem $
-registerWasmQuery("wasmQuery"); // rejestruje bibliotekę pod podaną przez użytkownika nazwę
-registerWasmQuery(["$", "wasmQuery", "test"]); // rejestruje bibliotekę pod wiele nazw podanych przez użytkownika naraz
+registerWasmQuery("wasmQuery"); // rejestruje bibliotekę pod podaną przez programistę nazwę
+registerWasmQuery(["$", "wasmQuery", "test"]); // rejestruje bibliotekę pod wiele nazw podanych przez programistę
 ```
 [Odpowiednik w GO](https://github.com/KrzysztofZawisla/WasmQuery/blob/master/src/go-src/core/wasmQueryRegisterLibrary.go) jest dostępny w pakiecie `core` i pliku `wasmQueryRegisterLibrary.go` pod funkcją o nazwie `WasmQueryRegisterLibrary`
 
