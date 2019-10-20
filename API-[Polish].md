@@ -310,3 +310,9 @@ Dostęp do modułu uzyskamy poprzez:
 $.math;
 ```
 Moduł ten udostępnia różne wartości i funkcje matematyczne.
+### Funkcja abs
+Funkcja ta zwraca nam wartości absolutne od podanych wartości.
+```ts
+$.math.abs(value: number): number;
+$.math.abs([...values: number[]]): number[];
+```
