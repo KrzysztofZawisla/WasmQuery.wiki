@@ -328,10 +328,14 @@ Moduł ten udostępnia informacje na temat geolokacji.
 ### Funkcja latitude
 Funkcja ta zwraca szerokość geograficzną urządzenia na którym jest wykonywana.
 ```ts
+$.geolocation.latitude(): Promise;
 await $.geolocation.latitude(): number;
+await $.geolocation.latitude(): PositionError;
 ```
 ### Funkcja longitude
 Funkcja ta zwraca wysokość geograficzną urządzenia na którym jest wykonywana.
 ```ts
+$.geolocation.longitude(): Promise;
 await $.geolocation.longitude(): number;
+await $.geolocation.longitude(): PositionError;
 ```
