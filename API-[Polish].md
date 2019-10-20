@@ -333,7 +333,7 @@ await $.geolocation.latitude(): number;
 await $.geolocation.latitude(): PositionError;
 ```
 ### Funkcja longitude
-Funkcja ta zwraca wysokość geograficzną urządzenia na którym jest wykonywana.
+Funkcja ta zwraca długość geograficzną urządzenia na którym jest wykonywana.
 ```ts
 $.geolocation.longitude(): Promise;
 await $.geolocation.longitude(): number;
