@@ -316,3 +316,22 @@ Funkcja ta zwraca nam wartości absolutne od podanych wartości.
 $.math.abs(value: number): number;
 $.math.abs([...values: number[]]): number[];
 ```
+
+***
+
+## Moduł Geolocation
+Dostęp do modułu uzyskamy poprzez:
+```ts
+$.geolocation;
+```
+Moduł ten udostępnia informacje na temat geolokacji.
+### Funkcja latitude
+Funkcja ta zwraca szerokość geograficzną urządzenia na którym jest wykonywana.
+```ts
+await $.geolocation.latitude(): number;
+```
+### Funkcja longitude
+Funkcja ta zwraca wysokość geograficzną urządzenia na którym jest wykonywana.
+```ts
+await $.geolocation.longitude(): number;
+```
