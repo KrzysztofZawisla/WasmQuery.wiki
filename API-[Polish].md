@@ -339,3 +339,16 @@ $.geolocation.longitude(): Promise;
 await $.geolocation.longitude(): number;
 await $.geolocation.longitude(): PositionError;
 ```
+
+***
+
+## Moduł secure
+Dostęp do modułu uzyskamy poprzez:
+```ts
+$.secure;
+```
+Moduł ten udostępnia funkcje które pozwolą lepiej zabezpieczyć twoją stronę internetową.  
+### Funkcja secureLinks  
+```ts
+$.secure.secureLinks(): null;
+```
