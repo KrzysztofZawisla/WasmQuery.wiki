@@ -114,7 +114,7 @@ $("h2")[3].hide();
 ## Moduł Time
 Dostęp do modułu uzyskamy poprzez:
 ```ts
-$.time;
+$.time: Object;
 ```
 Moduł ten pozwala na uzyskania szczegółowych informacji o czasie/dacie oraz na manipulacje nim/nią.
 ### Funkcja now
@@ -263,7 +263,7 @@ $.crypto.keccak512(value: string): string;
 ## Moduł Hash
 Dostęp do modułu uzyskamy poprzez:
 ```ts
-$.hash;
+$.hash: Object;
 ```
 Moduł ten pozwala wykorzystanie popularnych algorytmów haszujących.
 ### Funkcja adler32
