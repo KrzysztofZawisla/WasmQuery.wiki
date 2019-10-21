@@ -94,7 +94,13 @@ Dostęp do modułu uzyskamy poprzez:
 $: Function;
 ```
 
-Moduł ten w dość mocnym stopniu wzoruje się na [jQuery](https://jquery.com/). Zasada działania jest podobna do wspomnianego już [jQuery](https://jquery.com/) lecz nie identyczna. Pozwoliliśmy sobie rozbudować ideę „Write Less, Do More” poprzez zmianę sposobu działania konstruktora. W ShortQuery konstruktor zwraca tablice elementów wraz ze swoimi funkcjami oraz dodaje dla każdego elementu z tablicy funkcję która jest odpowiednikiem wykonywanym na całym zbiorze czyli tablicy. W skrócie dzięki temu rozwiązaniu możemy wywoływać funkcje dla poszczególnych elementów w ten sposób `$("selektor")[indeks].funkcja();`. Poza tym w ShortQuery większość funkcji nie zwraca this tylko stan końcowy elementu co pozwala na przetwarzanie tej informacji dalej w kodzie. Dodatkowo zastąpiliśmy model łańcuchowych wykonań funkcji na operacje tablicowe co jeszcze bardziej pozwoliło skrócić ilość kodu. Dla przykładu nadanie trzem elementom o klasie `test` atrybutu `alt` oraz `src` nie wygląda:
+Moduł ten w dość mocnym stopniu wzoruje się na [jQuery](https://jquery.com/). Zasada działania jest podobna do wspomnianego już [jQuery](https://jquery.com/) lecz nie identyczna. Pozwoliliśmy sobie rozbudować ideę „Write Less, Do More” poprzez zmianę sposobu działania konstruktora. W ShortQuery konstruktor zwraca tablice elementów wraz ze swoimi funkcjami oraz dodaje dla każdego elementu z tablicy funkcję która jest odpowiednikiem wykonywanym na całym zbiorze czyli tablicy. W skrócie dzięki temu rozwiązaniu możemy wywoływać funkcje dla poszczególnych elementów w ten sposób:
+
+```ts
+$("selektor")[indeks].funkcja();
+```
+
+Dodatkowo zastąpiliśmy model łańcuchowych wykonań funkcji na operacje tablicowe co jeszcze bardziej pozwoliło skrócić ilość kodu. Dla przykładu nadanie trzem elementom o klasie `test` atrybutu `alt` oraz `src` nie wygląda tak:
 
 ```ts
 $(".test").attr("alt", "Nosacz Sundajski").attr("src", "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Proboscis_Monkey.jpg/240px-Proboscis_Monkey.jpg");
@@ -229,7 +235,7 @@ $.time.nanosecond(): string;
 Dostęp do modułu uzyskamy poprzez:
 
 ```ts
-$.crypto;
+$.crypto: Object;
 ```
 
 Moduł ten pozwala wykorzystanie popularnych algorytmów szyfrujących/haszujących.
@@ -371,7 +377,7 @@ Moduł ten pozwala wykorzystanie popularnych algorytmów haszujących.
 Funkcja ta tworzy hash adler32.
 
 ```ts
-$.crypto.adler32(value: string): string;
+$.hash.adler32(value: string): string;
 ```
 
 ### Funkcja fnv1_32
@@ -379,7 +385,7 @@ $.crypto.adler32(value: string): string;
 Funkcja ta tworzy hash fnv1_32.
 
 ```ts
-$.crypto.fnv1_32(value: string): string;
+$.hash.fnv1_32(value: string): string;
 ```
 
 ### Funkcja fnv1a_32
@@ -387,7 +393,7 @@ $.crypto.fnv1_32(value: string): string;
 Funkcja ta tworzy hash fnv1a_32.
 
 ```ts
-$.crypto.fnv1a_32(value: string): string;
+$.hash.fnv1a_32(value: string): string;
 ```
 
 ### Funkcja fnv1_64
@@ -395,7 +401,7 @@ $.crypto.fnv1a_32(value: string): string;
 Funkcja ta tworzy hash fnv1_64.
 
 ```ts
-$.crypto.fnv1_64(value: string): string;
+$.hash.fnv1_64(value: string): string;
 ```
 
 ### Funkcja fnv1a_64
@@ -403,7 +409,7 @@ $.crypto.fnv1_64(value: string): string;
 Funkcja ta tworzy hash fnv1a_64.
 
 ```ts
-$.crypto.fnv1a_64(value: string): string;
+$.hash.fnv1a_64(value: string): string;
 ```
 
 ### Funkcja fnv1_128
@@ -411,7 +417,7 @@ $.crypto.fnv1a_64(value: string): string;
 Funkcja ta tworzy hash fnv1_128.
 
 ```ts
-$.crypto.fnv1_128(value: string): string;
+$.hash.fnv1_128(value: string): string;
 ```
 
 ### Funkcja fnv1a_128
@@ -419,7 +425,7 @@ $.crypto.fnv1_128(value: string): string;
 Funkcja ta tworzy hash fnv1a_128.
 
 ```ts
-$.crypto.fnv1a_128(value: string): string;
+$.hash.fnv1a_128(value: string): string;
 ```
 
 ***
@@ -429,7 +435,7 @@ $.crypto.fnv1a_128(value: string): string;
 Dostęp do modułu uzyskamy poprzez:
 
 ```ts
-$.math;
+$.math: Object;
 ```
 
 Moduł ten udostępnia różne wartości i funkcje matematyczne.
@@ -450,7 +456,7 @@ $.math.abs([...values: number[]]): number[];
 Dostęp do modułu uzyskamy poprzez:
 
 ```ts
-$.geolocation;
+$.geolocation: Object;
 ```
 
 Moduł ten udostępnia informacje na temat geolokacji.
@@ -461,8 +467,7 @@ Funkcja ta zwraca szerokość geograficzną urządzenia na którym jest wykonywa
 
 ```ts
 $.geolocation.latitude(): Promise;
-await $.geolocation.latitude(): number;
-await $.geolocation.latitude(): PositionError;
+await $.geolocation.latitude(): number | PositionError;
 ```
 
 ### Funkcja longitude
@@ -471,8 +476,7 @@ Funkcja ta zwraca długość geograficzną urządzenia na którym jest wykonywan
 
 ```ts
 $.geolocation.longitude(): Promise;
-await $.geolocation.longitude(): number;
-await $.geolocation.longitude(): PositionError;
+await $.geolocation.longitude(): number | PositionError;
 ```
 
 ***
@@ -482,7 +486,7 @@ await $.geolocation.longitude(): PositionError;
 Dostęp do modułu uzyskamy poprzez:
 
 ```ts
-$.secure;
+$.secure: Object;
 ```
 
 Moduł ten udostępnia funkcje które pozwolą lepiej zabezpieczyć twoją stronę internetową.  
