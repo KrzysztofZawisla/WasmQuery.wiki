@@ -351,7 +351,7 @@ Moduł ten udostępnia funkcje które pozwolą lepiej zabezpieczyć twoją stron
 ### Funkcja secureLinks  
 Funkcja ta zabezpiecza wszystkie tagi A na stronie poprzez dodanie do atrybuty rel wartości: noopener, noreferrer.
 ```ts
-$.secure.secureLinks(): null;
+$.secure.secureLinks(): void;
 ```
 ### Funkcja redirectToHTTPS
 Funkcja ta przekierowuje użytkownika na https wersję strony na której się znajduje.
